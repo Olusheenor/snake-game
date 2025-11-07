@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Classic Snake</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="game-container">
+      <h1>Classic Snake</h1>
+      <div class="hud">
+        <div>Score: <span id="score">0</span></div>
+        <div>High: <span id="highscore">0</span></div>
+      </div>
+
+      <canvas id="gameCanvas" width="600" height="600" aria-label="Snake game canvas"></canvas>
+
+      <div class="controls">
+        <button id="startBtn">Start</button>
+        <button id="restartBtn">Restart</button>
+      </div>
+
+      <div id="overlay" class="overlay hidden">
+        <div class="overlay-inner">
+          <h2>Game Over</h2>
+          <p>Your score: <span id="overlayScore">0</span></p>
+          <button id="overlayRestart">Play again</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
